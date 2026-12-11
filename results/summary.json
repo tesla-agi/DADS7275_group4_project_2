@@ -1,0 +1,94 @@
+{
+  "origins": 550,
+  "test_start": "2017-01-01 00:00:00",
+  "sarima_order": [
+    [
+      2,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      1,
+      24
+    ]
+  ],
+  "models": {
+    "Naive": {
+      "MAPE_1h": 3.307,
+      "MAPE_24h": 14.742,
+      "MAPE_168h": 18.011
+    },
+    "Seasonal naive 24h": {
+      "MAPE_1h": 7.462,
+      "MAPE_24h": 7.31,
+      "MAPE_168h": 11.024
+    },
+    "Seasonal naive 168h": {
+      "MAPE_1h": 11.269,
+      "MAPE_24h": 11.003,
+      "MAPE_168h": 11.039
+    },
+    "Moving average 24h": {
+      "MAPE_1h": 11.629,
+      "MAPE_24h": 12.456,
+      "MAPE_168h": 14.804
+    },
+    "Seasonal MA 4wk": {
+      "MAPE_1h": 10.103,
+      "MAPE_24h": 9.946,
+      "MAPE_168h": 9.972
+    },
+    "SARIMA": {
+      "MAPE_1h": 0.693,
+      "MAPE_24h": 5.389,
+      "MAPE_168h": 9.001
+    },
+    "SARIMAX": {
+      "MAPE_1h": 0.681,
+      "MAPE_24h": 4.81,
+      "MAPE_168h": 8.316
+    },
+    "Prophet": {
+      "MAPE_1h": 10.015,
+      "MAPE_24h": 10.152,
+      "MAPE_168h": 10.181
+    },
+    "LightGBM": {
+      "MAPE_1h": 0.78,
+      "MAPE_24h": 4.434,
+      "MAPE_168h": 8.456
+    },
+    "LSTM": {
+      "MAPE_1h": 1.32,
+      "MAPE_24h": 5.156,
+      "MAPE_168h": 10.227
+    },
+    "GRU": {
+      "MAPE_1h": 1.297,
+      "MAPE_24h": 4.947,
+      "MAPE_168h": 9.466
+    },
+    "TCN": {
+      "MAPE_1h": 1.266,
+      "MAPE_24h": 4.782,
+      "MAPE_168h": 8.531
+    },
+    "PatchTST": {
+      "MAPE_1h": 1.828,
+      "MAPE_24h": 4.543,
+      "MAPE_168h": 8.206
+    },
+    "TimesFM 2.5": {
+      "MAPE_1h": 0.75,
+      "MAPE_24h": 3.369,
+      "MAPE_168h": 4.678
+    },
+    "Chronos-Bolt": {
+      "MAPE_1h": 1.049,
+      "MAPE_24h": 4.397,
+      "MAPE_168h": 8.591
+    }
+  }
+}
